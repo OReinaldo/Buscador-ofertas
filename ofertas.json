@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "29/11/2026 07:40",
-    "total_ofertas": 1179,
+    "ultima_actualizacion": "29/11/2026 16:59",
+    "total_ofertas": 1180,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15250,6 +15250,19 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "28/11/2026"
+        },
+        {
+            "title": "Preparador físico",
+            "company": "Futebol",
+            "location": "Barcelos, Braga, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4496072653",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "29/11/2026"
         }
     ]
 }
