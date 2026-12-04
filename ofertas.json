@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "03/12/2026 10:20",
-    "total_ofertas": 1186,
+    "ultima_actualizacion": "04/12/2026 08:57",
+    "total_ofertas": 1187,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15341,6 +15341,19 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "03/12/2026"
+        },
+        {
+            "title": "Activations & Social Media Trainee",
+            "company": "JD Sports Iberia",
+            "location": "Viseu, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Prácticas / Beca",
+            "tipo_contrato": "Prácticas / Beca",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4498187092",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "04/12/2026"
         }
     ]
 }
