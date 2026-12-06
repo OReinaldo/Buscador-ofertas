@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "05/12/2026 17:17",
-    "total_ofertas": 1196,
+    "ultima_actualizacion": "06/12/2026 07:46",
+    "total_ofertas": 1197,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15471,6 +15471,19 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "05/12/2026"
+        },
+        {
+            "title": "Técnico/a de Controlo Económico",
+            "company": "Liga Portugal",
+            "location": "Porto Metropolitan Area",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4498164506",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "06/12/2026"
         }
     ]
 }
