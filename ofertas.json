@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "06/12/2026 07:46",
-    "total_ofertas": 1197,
+    "ultima_actualizacion": "06/12/2026 17:15",
+    "total_ofertas": 1198,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15481,6 +15481,19 @@
             "tipo_contrato": "Jornada Completa",
             "site": "linkedin",
             "job_url": "https://www.linkedin.com/jobs/view/4498164506",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "06/12/2026"
+        },
+        {
+            "title": "Graduado en ciencias de la actividad fisica",
+            "company": "KNS Sport",
+            "location": "A Baiuca, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4498962459",
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "06/12/2026"
