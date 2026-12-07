@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "06/12/2026 17:15",
-    "total_ofertas": 1198,
+    "ultima_actualizacion": "07/12/2026 08:30",
+    "total_ofertas": 1199,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15497,6 +15497,19 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "06/12/2026"
+        },
+        {
+            "title": "GOALKEEPER COACH — 11-A-SIDE FOOTBALL",
+            "company": "Ultimate Keeper",
+            "location": "Moreira de Conegos, Braga, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4498984344",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "07/12/2026"
         }
     ]
 }
