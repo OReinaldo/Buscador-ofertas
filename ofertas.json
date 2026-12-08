@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "07/12/2026 08:30",
-    "total_ofertas": 1199,
+    "ultima_actualizacion": "08/12/2026 05:09",
+    "total_ofertas": 1201,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15510,6 +15510,32 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "07/12/2026"
+        },
+        {
+            "title": "COORDINADOR@ CENTROS LOGÍSTICOS",
+            "company": "KALEIDO, Ideas & Logistics",
+            "location": "Porriño, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4498655669",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "08/12/2026"
+        },
+        {
+            "title": "Responsável de Desporto Braga (25.500€ - 31.000€)",
+            "company": "Decathlon",
+            "location": "Braga, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4499428117",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "08/12/2026"
         }
     ]
 }
