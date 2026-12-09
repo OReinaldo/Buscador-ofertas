@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "08/12/2026 20:33",
-    "total_ofertas": 1204,
+    "ultima_actualizacion": "09/12/2026 11:39",
+    "total_ofertas": 1206,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15575,6 +15575,32 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "08/12/2026"
+        },
+        {
+            "title": "Comercial And Business Development",
+            "company": "Leça Futebol Clube, Futebol, SAD",
+            "location": "Porto, Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4500272147",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "09/12/2026"
+        },
+        {
+            "title": "Controlador de Qualidade - Seamless (M/F) - Braga",
+            "company": "Playvest | Nextil Sports",
+            "location": "Braga, Braga, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4500261032",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "09/12/2026"
         }
     ]
 }
