@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "09/12/2026 11:39",
-    "total_ofertas": 1206,
+    "ultima_actualizacion": "10/12/2026 06:18",
+    "total_ofertas": 1211,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15601,6 +15601,71 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "09/12/2026"
+        },
+        {
+            "title": "Coordinador/a de Proyectos de Obras Lineales,..",
+            "company": "Agudiza Ingeniería",
+            "location": "Greater Vigo Metropolitan Area",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4500294781",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "10/12/2026"
+        },
+        {
+            "title": "Club Manager - Physical Vila Nova de Famalicão",
+            "company": "Physical",
+            "location": "Vila Nova de Famalicão, Braga, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4499622377",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "10/12/2026"
+        },
+        {
+            "title": "Club Ambassador – Porto, Portugal",
+            "company": "Westfield FC",
+            "location": "Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4499343510",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "10/12/2026"
+        },
+        {
+            "title": "Mozo/a de almacén: Preparador/a de pedidos",
+            "company": "Eurobanan",
+            "location": "Vigo, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4500465771",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "10/12/2026"
+        },
+        {
+            "title": "Mozo/a de almacén: Preparador/a de pedidos",
+            "company": "Eurobanan",
+            "location": "Porriño, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4500413469",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "10/12/2026"
         }
     ]
 }
