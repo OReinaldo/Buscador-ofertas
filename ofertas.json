@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "10/12/2026 06:18",
-    "total_ofertas": 1211,
+    "ultima_actualizacion": "11/12/2026 01:39",
+    "total_ofertas": 1214,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15666,6 +15666,45 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "10/12/2026"
+        },
+        {
+            "title": "Supply Chain Manager",
+            "company": "Trivium Packaging",
+            "location": "Pontevedra, GA, Spain",
+            "modalidad": "Híbrido",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "indeed",
+            "job_url": "https://es.indeed.com/viewjob?jk=b7aeacd92ab1f01c",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "11/12/2026"
+        },
+        {
+            "title": "Encargado/a Mantenimiento",
+            "company": "Celta",
+            "location": "Vigo, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4500853788",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "11/12/2026"
+        },
+        {
+            "title": "Personal Trainer (M/F)",
+            "company": "Empire Fitness Club",
+            "location": "Amarante, Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4498302525",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "11/12/2026"
         }
     ]
 }
