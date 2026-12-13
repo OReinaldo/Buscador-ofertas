@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "12/12/2026 01:37",
-    "total_ofertas": 1218,
+    "ultima_actualizacion": "13/12/2026 00:14",
+    "total_ofertas": 1220,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15757,6 +15757,32 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "12/12/2026"
+        },
+        {
+            "title": "Supply Chain Manager",
+            "company": "Trivium Packaging",
+            "location": "Pontevedra, GA, Spain",
+            "modalidad": "Híbrido",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "indeed",
+            "job_url": "https://es.indeed.com/viewjob?jk=28890a04a2227dc4",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "13/12/2026"
+        },
+        {
+            "title": "Consultor de vendas",
+            "company": "101 Training Club",
+            "location": "Felgueiras, Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4501506820",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "13/12/2026"
         }
     ]
 }
