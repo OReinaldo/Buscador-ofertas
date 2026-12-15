@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "14/12/2026 06:30",
-    "total_ofertas": 1220,
+    "ultima_actualizacion": "15/12/2026 05:18",
+    "total_ofertas": 1222,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15783,6 +15783,32 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "13/12/2026"
+        },
+        {
+            "title": "Project Manager – Innovation & Business Growth.",
+            "company": "Startups.st 🐦🔥",
+            "location": "Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4501995369",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "15/12/2026"
+        },
+        {
+            "title": "Treinador de GR/Treinador adjunto",
+            "company": "AJM Lamoso - Equipa Sénior",
+            "location": "Paços de Ferreira, Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4501974754",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "15/12/2026"
         }
     ]
 }
