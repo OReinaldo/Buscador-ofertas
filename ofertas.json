@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "15/12/2026 05:18",
-    "total_ofertas": 1222,
+    "ultima_actualizacion": "16/12/2026 03:47",
+    "total_ofertas": 1227,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15809,6 +15809,71 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "15/12/2026"
+        },
+        {
+            "title": "Consultor/a de Operaciones",
+            "company": "Improven | Consultoría de Negocio",
+            "location": "Vigo, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4502644848",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "16/12/2026"
+        },
+        {
+            "title": "Project Manager Interiorismo Retail",
+            "company": "El Corte Inglés",
+            "location": "Vigo, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4500725849",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "16/12/2026"
+        },
+        {
+            "title": "Coordinador/a de Proyectos de Obras Lineales,...,",
+            "company": "Agudiza Ingeniería",
+            "location": "Greater Vigo Metropolitan Area",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4501984071",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "16/12/2026"
+        },
+        {
+            "title": "Internship - Finances",
+            "company": "Sport Zone",
+            "location": "Porto, P13, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Prácticas / Beca",
+            "tipo_contrato": "Prácticas / Beca",
+            "site": "indeed",
+            "job_url": "https://pt.indeed.com/viewjob?jk=a959493cd8f5df4f",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "16/12/2026"
+        },
+        {
+            "title": "Professor(a) de Atividade Física e Desportiva - Esposende",
+            "company": "Cooperativa de Solidariedade Social Múltipla Escolha Crl",
+            "location": "Esposende, P03, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Media Jornada",
+            "tipo_contrato": "Media Jornada",
+            "site": "indeed",
+            "job_url": "https://pt.indeed.com/viewjob?jk=687c8d2afe49f1b8",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "16/12/2026"
         }
     ]
 }
