@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "17/12/2026 15:10",
-    "total_ofertas": 1231,
+    "ultima_actualizacion": "17/12/2026 20:38",
+    "total_ofertas": 1234,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15923,6 +15923,45 @@
             "tipo_contrato": "Jornada Completa",
             "site": "linkedin",
             "job_url": "https://www.linkedin.com/jobs/view/4501977174",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "17/12/2026"
+        },
+        {
+            "title": "Consultor/a de Transformación Digital e Inteligencia Artificial",
+            "company": "EGA CONSULTORES",
+            "location": "Vigo, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4501198536",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "17/12/2026"
+        },
+        {
+            "title": "Entrenador de fitness",
+            "company": "Espagat urban gym & spa",
+            "location": "Santiago de Compostela, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4492286982",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "17/12/2026"
+        },
+        {
+            "title": "COH Sales Associate",
+            "company": "Coach",
+            "location": "Vila do Conde, Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4502016645",
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "17/12/2026"
