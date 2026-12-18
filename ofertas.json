@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "18/12/2026 05:35",
-    "total_ofertas": 1235,
+    "ultima_actualizacion": "18/12/2026 15:05",
+    "total_ofertas": 1239,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15975,6 +15975,58 @@
             "tipo_contrato": "Jornada Completa",
             "site": "linkedin",
             "job_url": "https://www.linkedin.com/jobs/view/4502654257",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "18/12/2026"
+        },
+        {
+            "title": "Gerente de Operaciones y Desarrollo de Negocio (sector pesquero/alimentario)",
+            "company": "Randstad España",
+            "location": "Porriño, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4502515908",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "18/12/2026"
+        },
+        {
+            "title": "Coordinador/a de Proyectos de Obras Lineales,...,,",
+            "company": "Agudiza Ingeniería",
+            "location": "Greater Vigo Metropolitan Area",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4504114130",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "18/12/2026"
+        },
+        {
+            "title": "Sales development representative - German Market",
+            "company": "Cluber",
+            "location": "A Coruña, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4503984411",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "18/12/2026"
+        },
+        {
+            "title": "Fisioterapeuta",
+            "company": "Club 5basket",
+            "location": "Gondomar, Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4503965952",
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "18/12/2026"
