@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "17/12/2026 20:38",
-    "total_ofertas": 1234,
+    "ultima_actualizacion": "18/12/2026 05:35",
+    "total_ofertas": 1235,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -15965,6 +15965,19 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "17/12/2026"
+        },
+        {
+            "title": "Gestor/a de Projetos - Inovação e Desenvolvimento de Software",
+            "company": "Liga Portugal",
+            "location": "Porto Metropolitan Area",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4502654257",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "18/12/2026"
         }
     ]
 }
