@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "19/12/2026 14:18",
-    "total_ofertas": 1239,
+    "ultima_actualizacion": "19/12/2026 19:52",
+    "total_ofertas": 1240,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16030,6 +16030,19 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "18/12/2026"
+        },
+        {
+            "title": "Operator & License Owner, Santiago",
+            "company": "Stranger Soccer",
+            "location": "Santiago de Compostela, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4504373521",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "19/12/2026"
         }
     ]
 }
