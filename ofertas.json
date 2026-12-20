@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "19/12/2026 19:52",
-    "total_ofertas": 1240,
+    "ultima_actualizacion": "20/12/2026 05:16",
+    "total_ofertas": 1241,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16043,6 +16043,19 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "19/12/2026"
+        },
+        {
+            "title": "Comercial (m/f) – Clubes Desportivos & Lares e Centros de Dia | Grupo GESBE Saúde",
+            "company": "Grupo Gesbe",
+            "location": "Maia, P13, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "indeed",
+            "job_url": "https://pt.indeed.com/viewjob?jk=e1868e9671cef856",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "20/12/2026"
         }
     ]
 }
