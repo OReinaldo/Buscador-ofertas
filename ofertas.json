@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "21/12/2026 05:52",
-    "total_ofertas": 1241,
+    "ultima_actualizacion": "21/12/2026 17:58",
+    "total_ofertas": 1244,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16056,6 +16056,45 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "20/12/2026"
+        },
+        {
+            "title": "Supply Chain Manager | Entorno Industrial Multinacional",
+            "company": "QUICK UP",
+            "location": "Pontevedra, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4504837140",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "21/12/2026"
+        },
+        {
+            "title": "Coordinador/a para Proyectos de Obras Lineales",
+            "company": "Agudiza Ingeniería",
+            "location": "Greater Vigo Metropolitan Area",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4504815032",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "21/12/2026"
+        },
+        {
+            "title": "Gerente de clube",
+            "company": "Focus Fitness",
+            "location": "Barcelos, Braga, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4504573632",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "21/12/2026"
         }
     ]
 }
