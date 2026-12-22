@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "21/12/2026 17:58",
-    "total_ofertas": 1244,
+    "ultima_actualizacion": "22/12/2026 06:50",
+    "total_ofertas": 1245,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16095,6 +16095,19 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "21/12/2026"
+        },
+        {
+            "title": "Coordinador de ventas",
+            "company": "LAR42 GROUP",
+            "location": "Vigo, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4505110129",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "22/12/2026"
         }
     ]
 }
