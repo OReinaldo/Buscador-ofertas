@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "22/12/2026 06:50",
-    "total_ofertas": 1245,
+    "ultima_actualizacion": "22/12/2026 15:57",
+    "total_ofertas": 1247,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16106,6 +16106,32 @@
             "site": "linkedin",
             "job_url": "https://www.linkedin.com/jobs/view/4505110129",
             "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "22/12/2026"
+        },
+        {
+            "title": "Personal Trainer (M/F)",
+            "company": "Empire Fitness Club",
+            "location": "Amarante, Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4504867643",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "22/12/2026"
+        },
+        {
+            "title": "Mozo/a de almacén: Preparador/a de pedidos",
+            "company": "Eurobanan",
+            "location": "Vigo, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4505175264",
+            "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "22/12/2026"
         }
