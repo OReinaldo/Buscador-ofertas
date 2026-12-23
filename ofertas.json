@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "22/12/2026 21:32",
-    "total_ofertas": 1247,
+    "ultima_actualizacion": "23/12/2026 06:14",
+    "total_ofertas": 1248,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16134,6 +16134,19 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "22/12/2026"
+        },
+        {
+            "title": "Coach // Instrutor de Fitness",
+            "company": "BHOUT",
+            "location": "Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4503550853",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "23/12/2026"
         }
     ]
 }
