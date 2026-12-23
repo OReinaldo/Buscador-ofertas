@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "23/12/2026 15:51",
-    "total_ofertas": 1252,
+    "ultima_actualizacion": "23/12/2026 21:23",
+    "total_ofertas": 1253,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16197,6 +16197,19 @@
             "site": "linkedin",
             "job_url": "https://www.linkedin.com/jobs/view/4505932903",
             "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "23/12/2026"
+        },
+        {
+            "title": "Business Development Manager",
+            "company": "Hubexo",
+            "location": "Vigo, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4503818682",
+            "categoria": "EMPRESAS",
             "estado": "Pendiente",
             "fecha": "23/12/2026"
         }
