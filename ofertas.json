@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "24/12/2026 15:45",
-    "total_ofertas": 1257,
+    "ultima_actualizacion": "24/12/2026 21:20",
+    "total_ofertas": 1258,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16157,7 +16157,7 @@
             "tipo_contrato": "Jornada Completa",
             "site": "linkedin",
             "job_url": "https://www.linkedin.com/jobs/view/4505961351",
-            "categoria": "EMPRESAS",
+            "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "23/12/2026"
         },
@@ -16261,6 +16261,19 @@
             "tipo_contrato": "Jornada Completa",
             "site": "linkedin",
             "job_url": "https://www.linkedin.com/jobs/view/4506191137",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "24/12/2026"
+        },
+        {
+            "title": "European Programmes and Innovation Manager (Santiago de Compostela, Vigo, A Coruña)",
+            "company": "FEUGA. Fundación Empresa-Universidad Gallega",
+            "location": "Santiago de Compostela, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4506162277",
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "24/12/2026"
