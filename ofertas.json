@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "23/12/2026 21:23",
-    "total_ofertas": 1253,
+    "ultima_actualizacion": "24/12/2026 06:20",
+    "total_ofertas": 1255,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16157,7 +16157,7 @@
             "tipo_contrato": "Jornada Completa",
             "site": "linkedin",
             "job_url": "https://www.linkedin.com/jobs/view/4505961351",
-            "categoria": "DEPORTE",
+            "categoria": "EMPRESAS",
             "estado": "Pendiente",
             "fecha": "23/12/2026"
         },
@@ -16212,6 +16212,32 @@
             "categoria": "EMPRESAS",
             "estado": "Pendiente",
             "fecha": "23/12/2026"
+        },
+        {
+            "title": "Business Development Manager",
+            "company": "Hubexo",
+            "location": "Vigo, GA, Spain",
+            "modalidad": "Híbrido",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "indeed",
+            "job_url": "https://es.indeed.com/viewjob?jk=44bbf5abb4392219",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "24/12/2026"
+        },
+        {
+            "title": "bjj coach",
+            "company": "Flow Bjj Cucujães",
+            "location": "Porto, Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4503753536",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "24/12/2026"
         }
     ]
 }
