@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "25/12/2026 06:23",
-    "total_ofertas": 1259,
+    "ultima_actualizacion": "25/12/2026 15:48",
+    "total_ofertas": 1260,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16287,6 +16287,19 @@
             "tipo_contrato": "Jornada Completa",
             "site": "linkedin",
             "job_url": "https://www.linkedin.com/jobs/view/4506166181",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "25/12/2026"
+        },
+        {
+            "title": "Business Analyst",
+            "company": "Parfois",
+            "location": "Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4502885936",
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "25/12/2026"
