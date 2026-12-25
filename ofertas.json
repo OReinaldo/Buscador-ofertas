@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "24/12/2026 21:20",
-    "total_ofertas": 1258,
+    "ultima_actualizacion": "25/12/2026 06:23",
+    "total_ofertas": 1259,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16277,6 +16277,19 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "24/12/2026"
+        },
+        {
+            "title": "Personal Trainer (m/f) - Holmes Place Boavista",
+            "company": "Holmes Place Portugal",
+            "location": "Porto, Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4506166181",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "25/12/2026"
         }
     ]
 }
