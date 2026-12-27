@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "27/12/2026 15:26",
-    "total_ofertas": 1260,
+    "ultima_actualizacion": "27/12/2026 20:45",
+    "total_ofertas": 1261,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16157,7 +16157,7 @@
             "tipo_contrato": "Jornada Completa",
             "site": "linkedin",
             "job_url": "https://www.linkedin.com/jobs/view/4505961351",
-            "categoria": "DEPORTE",
+            "categoria": "EMPRESAS",
             "estado": "Pendiente",
             "fecha": "23/12/2026"
         },
@@ -16303,6 +16303,19 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "25/12/2026"
+        },
+        {
+            "title": "Enfermeiro/a – Futebol",
+            "company": "Grupo Gesbe",
+            "location": "Vila Nova de Gaia, P13, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Proyecto / Freelance",
+            "tipo_contrato": "Proyecto / Freelance",
+            "site": "indeed",
+            "job_url": "https://pt.indeed.com/viewjob?jk=52a9b43087c591e0",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "27/12/2026"
         }
     ]
 }
