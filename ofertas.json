@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "28/12/2026 06:54",
-    "total_ofertas": 1261,
+    "ultima_actualizacion": "28/12/2026 19:13",
+    "total_ofertas": 1263,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16316,6 +16316,32 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "27/12/2026"
+        },
+        {
+            "title": "Entrenador personal",
+            "company": "SUAS MOVEMENTO",
+            "location": "Pontevedra, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4506815820",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "28/12/2026"
+        },
+        {
+            "title": "Técnico(a) de Formação",
+            "company": "PerCursos - Formação, Media & Sports",
+            "location": "Matosinhos, Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4506819327",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "28/12/2026"
         }
     ]
 }
