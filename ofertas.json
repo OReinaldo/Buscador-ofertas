@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "29/12/2026 07:22",
-    "total_ofertas": 1263,
+    "ultima_actualizacion": "29/12/2026 16:36",
+    "total_ofertas": 1265,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16342,6 +16342,32 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "28/12/2026"
+        },
+        {
+            "title": "Coordinador/a para Proyectos de Obras Lineales,",
+            "company": "Agudiza Ingeniería",
+            "location": "Greater Vigo Metropolitan Area",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4507055319",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "29/12/2026"
+        },
+        {
+            "title": "Buying Assistant Trainee",
+            "company": "Sport Zone",
+            "location": "Maia, P13, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Prácticas / Beca",
+            "tipo_contrato": "Prácticas / Beca",
+            "site": "indeed",
+            "job_url": "https://pt.indeed.com/viewjob?jk=f712dbeaab631dac",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "29/12/2026"
         }
     ]
 }
