@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "29/12/2026 16:36",
-    "total_ofertas": 1265,
+    "ultima_actualizacion": "30/12/2026 06:47",
+    "total_ofertas": 1266,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16368,6 +16368,19 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "29/12/2026"
+        },
+        {
+            "title": "Buying Assistant Trainee",
+            "company": "Sport Zone",
+            "location": "Maia, Porto, Portugal",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Prácticas / Beca",
+            "tipo_contrato": "Prácticas / Beca",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4507032274",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "30/12/2026"
         }
     ]
 }
