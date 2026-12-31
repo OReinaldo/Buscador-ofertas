@@ -1,6 +1,6 @@
 {
-    "ultima_actualizacion": "31/12/2026 06:46",
-    "total_ofertas": 1268,
+    "ultima_actualizacion": "31/12/2026 16:30",
+    "total_ofertas": 1270,
     "ofertas": [
         {
             "title": "Senior Director, Technical Services",
@@ -16407,6 +16407,32 @@
             "categoria": "DEPORTE",
             "estado": "Pendiente",
             "fecha": "30/12/2026"
+        },
+        {
+            "title": "Coordinador/a para Proyectos de Obras Lineales,.",
+            "company": "Agudiza Ingeniería",
+            "location": "Greater Vigo Metropolitan Area",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4507595713",
+            "categoria": "EMPRESAS",
+            "estado": "Pendiente",
+            "fecha": "31/12/2026"
+        },
+        {
+            "title": "Store Manager (M/F) JD Algarve",
+            "company": "JD Sports Iberia",
+            "location": "La Estrada, Galicia, Spain",
+            "modalidad": "Presencial",
+            "tipo_jornada": "Jornada Completa",
+            "tipo_contrato": "Jornada Completa",
+            "site": "linkedin",
+            "job_url": "https://www.linkedin.com/jobs/view/4507815135",
+            "categoria": "DEPORTE",
+            "estado": "Pendiente",
+            "fecha": "31/12/2026"
         }
     ]
 }
